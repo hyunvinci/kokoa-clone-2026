@@ -13,7 +13,6 @@
 }
 .nav__link {
     position:relative;
-    color: #2e363e;
 }
 
 .nav__notification {
@@ -31,7 +30,7 @@
     bottom: 60%;
 }
 
-.nav__notification.empty {
+.nav__notification.empty:empty {
     width:8px;
     height:8px;
     left: 80%;
