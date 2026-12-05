@@ -117,13 +117,14 @@
     width:100%;
     border: var(--main-border);
     border-radius: 20px;
+    box-sizing: border-box;
 }
 
 .reply__column:last-child > svg,
 .reply__column:last-child button {
     position: absolute;
-    right: -3px;
-    top: 2px;
+    right: 3px;
+    top: 5px;
 }
 
 .reply__column:last-child > svg {
